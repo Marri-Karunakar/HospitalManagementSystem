@@ -1,0 +1,5 @@
+{"properties": [{
+  "name": "lsnrctl",
+  "type": "java.lang.String",
+  "description": "A description for 'lsnrctl'"
+}]}
